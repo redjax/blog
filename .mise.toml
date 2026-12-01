@@ -2,6 +2,6 @@
 hugo-extended = "0.171.0"
 go = "1.27.4"
 direnv = "2.38.2"
-"aqua:go-task/task" = "3.54.0"
+"aqua:go-task/task" = "3.55.0"
 "aqua:errata-ai/vale" = "3.29.0"
 "aqua:lycheeverse/lychee" = "0.24.2"
