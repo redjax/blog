@@ -1,6 +1,6 @@
 [tools]
-hugo-extended = "0.171.2"
-go = "1.27.4"
+hugo-extended = "0.172.0"
+go = "1.27.5"
 direnv = "2.38.2"
 "aqua:go-task/task" = "3.55.0"
 "aqua:errata-ai/vale" = "3.30.0"
